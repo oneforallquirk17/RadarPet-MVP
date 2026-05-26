@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste - RadarPet - MVP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     
+    <header>
+        <div class="logo-area">
+            <span class="logo-icone">🐾</span>
+            <h1>RadarPet</h1>
+        </div>
+        <p class="slogan">The Winners - Transformando tecnologia em proteção para o seu melhor amigo</p>
+    </header>
+
+    <main class="container-principal">
+
+        <section class="card-servico cadastro">
+            <div class="card-cabecalho">
+                <span class="card-icone">📋</span>
+                <h2>1. Proteger meu pet (Cadastrar)</h2>
+            </div>
+            <p>Registre seu animal de estimação. coloque suas informções de contato e gere o QR code exclusivo para a medalhinha dele.</p>
+
+            <form id="form-cadastro">
+                <div class="campo-grupo">
+                    <label for="nome-dono">Nome do Dono:</label>
+                    <input type="text" id="nome-dono" placeholder="Seu nome completo" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="telefone-dono">Telefone de Contato:</label>
+                    <input type="tel" id="telefone-dono" placeholder="(81) 99999-9999" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="nome-pet">Nome do Pet:</label>
+                    <input type="text" id="nome-pet" placeholder="Nome do animal" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="porte-pet">Porte do Animal:</label>
+                    <select id="porte-pet" required>
+                        <option value="">Selecione...</option>
+                        <option value="pequeno">Pequeno</option>
+                        <option value="medio">Médio</option>
+                        <option value="grande">Grande</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-acao btn-verde">Gerar QR Code da Medalha</button>
+
+                <div id="area-qrcode" style="margin-top: 20px; display: flex; justify-content: center;"></div>
+            </form>
+        </section>
+
+        <section class="card-servico alerta-perda">
+            <div class="card-cabecalho">
+                <span class="card-icone">🚨</span>
+                <h2>2. Perdi o meu Pet (Alerta Máximo)</h2>
+            </div>
+            <p>Seu amigo sumiu? Não entre em pânico. Ative o modo de alerta para que a página do QR code avise quem o encontrar ou gere um cataz digital de buscas.</p>
+
+            <form id="form-alerta">
+                <div class="campo-grupo">
+                    <label for="id-medalha">Código da Medalha ou Nome do Pet:</label>
+                    <input type="text" id="id-medalha" placeholder="Ex: Thor ou Id #1234" required>
+                </div>
+                <div class="campo-grupo">
+                    <label for="local-sumiu">Último local Visto:</label>
+                    <input type="text" id="local-sumiu" placeholder="Bairro ou ponto de referência" required>
+                </div>
+                <button id="btn-alerta" type="button">🚨 Ativar Alerta de Desaparecimento</button>
+            </form>
+        </section>
+
+        <section class="card-servico achados">
+            <div class="card-cabecalho">
+                <span class="card-icone">🔍</span>
+                <h2>3. Pets Avistados / encontrados</h2>
+            </div>
+            <p>Encontrou um animal na rua com ou sem coleira? Veja aqui os últimos regitros de pets avistados pela comuidade na sua região.</p>
+
+            <div class="mural-pets">
+                <div class="pet-item">
+                    <span class="pet-foto-ficticia">🐶</span>
+                    <div class="pet-info">
+                        <h3>Visto no Bairro Boa Vista</h3>
+                        <p>Cão sem raça definida, porte médio, cor caramelo. Parecia assustado.</p>
+                        <span class="tag-tempo">Há 2 horas</span>
+                    </div>
+                </div>
+
+                <div class="pet-item">
+                    <span class="pet-foto-ficticia">🐱</span>
+                    <h3>Visto perto do IFPE</h3>
+                    <p>Gato siamês, com coleira azul (sem QR code). Muito manso.</p>
+                    <span class="teag-tempo">Há 5 horas</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

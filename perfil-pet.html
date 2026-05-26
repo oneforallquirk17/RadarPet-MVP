@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RadarPet - Pet Encontrado!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-perfil">
+
+    <main class="container-principal">
+        
+        <div class="alerta-topo">
+            <span class="piscando">🚨</span>
+            <h2>Este Pet Está Sendo Procurado!</h2>
+        </div>
+
+        <section class="card-servico perfil-detalhes">
+            <div class="foto-perfil-container">
+                <span class="foto-avatar">🐶</span>
+            </div>
+            
+            <h1 id="exibir-nome-pet">Carregando...</h1>
+            <p class="badge-porte" id="exibir-porte-pet">Porte: ---</p>
+
+            <div class="info-dono-box">
+                <p><strong>Dono(a):</strong> <span id="exibir-nome-dono">---</span></p>
+                <p><strong>Mensagem do Dono:</strong> Por favor, se você me encontrou, avise minha família imediatamente. Estou muito assustado!</p>
+            </div>
+        </section>
+
+        <section class="acoes-encontrado">
+            
+            <button id="btn-enviar-localizacao" class="btn-acao btn-verde">
+                📍 Enviar Minha Localização Atual
+            </button>
+            <p class="ajuda-texto">Usa o GPS do seu celular para mandar o mapa exato para o dono.</p>
+
+            <a id="link-ligar-dono" href="#" class="btn-acao btn-azul-ligar">
+                📞 Ligar para o Dono Agora
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="perfil.js"></script>
+</body>
+</html>

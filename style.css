@@ -1,0 +1,326 @@
+/* ==================== 1. RESET E CONFIGURAÇÕES GERAIS ==================== */
+/* Zera as margens padrão do navegador e ativa o box-sizing profissional */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Força a página a ter um fundo escuro e centraliza o "app" na tela do computador */
+body {
+    background-color: #0f0f12;
+    color: #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+/* ==================== 2. CONTAINER DO APLICATIVO (O SEGREDO) ==================== */
+/* Limita a largura máxima para simular perfeitamente a proporção de um celular */
+.container-principal, header {
+    width: 100%;
+    max-width: 410px; /* Largura exata de um smartphone moderno */
+}
+
+/* ==================== 3. ESTILIZAÇÃO DO TOPO (HEADER) ==================== */
+header {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    background: linear-gradient(135deg, #1a1a24 0%, #121217 100%);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #272730;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.logo-icone {
+    font-size: 1.8rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    color: #00bc7d; /* Verde característico do RadarPet */
+    font-weight: 700;
+}
+
+.slogan {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* ==================== 4. CARDS DE SERVIÇOS (AS SEÇÕES) ==================== */
+.card-servico {
+    background-color: #161620;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #272730;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.card-icone {
+    font-size: 1.4rem;
+}
+
+.card-servico h2 {
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.card-servico > p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+/* ==================== 5. FORMULÁRIOS E INPUTS ==================== */
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.campo-grupo label {
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    font-weight: 600;
+}
+
+/* Estilização unificada de caixas de texto e caixas de seleção */
+input[type="text"],
+input[type="tel"],
+select {
+    width: 100%;
+    padding: 12px;
+    background-color: #0f0f14;
+    color: #ffffff;
+    border: 2px solid #2d2d3d;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    background-color: #12121a;
+}
+
+/* Customização específica do foco de cada seção */
+.cadastro input:focus, .cadastro select:focus { border-color: #00bc7d; }
+.alerta-perda input:focus { border-color: #ef4444; }
+
+/* ==================== 6. BOTÕES DE AÇÃO ==================== */
+.btn-acao {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.2s ease;
+    margin-top: 5px;
+}
+
+.btn-acao:active {
+    transform: scale(0.98); /* Efeito de clique físico no celular */
+}
+
+.btn-verde {
+    background-color: #00bc7d;
+    color: #ffffff;
+}
+
+.btn-vermelho {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.btn-acao:hover {
+    filter: brightness(1.15);
+}
+
+/* ==================== 7. MURAL DE PETS ACHADOS ==================== */
+.mural-pets {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pet-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #0f0f14;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #21212b;
+}
+
+.pet-foto-ficticia {
+    font-size: 2rem;
+    background-color: #1c1c28;
+    padding: 10px;
+    border-radius: 50%;
+    min-width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pet-info h3 {
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin-bottom: 2px;
+}
+
+.pet-info p {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    line-height: 1.4;
+    margin-bottom: 4px;
+}
+
+.tag-tempo, .teag-tempo {
+    font-size: 0.7rem;
+    color: #38bdf8; /* Azul claro para destacar o tempo */
+    font-weight: 600;
+}
+
+/* ==================== 8. ESTILOS DA TELA DE PERFIL DO PET ==================== */
+.body-perfil {
+    background-color: #0b0b0e;
+}
+
+.alerta-topo {
+    background-color: #ef4444;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.alerta-topo h2 {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Efeito piscante para chamar atenção no celular */
+@keyframes piscar {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+.piscando {
+    animation: piscar 1.5s infinite;
+    font-size: 1.2rem;
+}
+
+.perfil-detalhes {
+    text-align: center;
+}
+
+.foto-perfil-container {
+    margin-bottom: 15px;
+}
+
+.foto-avatar {
+    font-size: 3.5rem;
+    background-color: #222230;
+    padding: 20px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.perfil-detalhes h1 {
+    font-size: 1.8rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.badge-porte {
+    background-color: #3b82f6;
+    color: #ffffff;
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.info-dono-box {
+    background-color: #0f0f14;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    border: 1px solid #21212b;
+}
+
+.info-dono-box p {
+    margin-bottom: 8px;
+    color: #cbd5e1;
+}
+
+.info-dono-box strong {
+    color: #ffffff;
+}
+
+.acoes-encontrado {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-azul-ligar {
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    display: block;
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.ajuda-texto {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    text-align: center;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
